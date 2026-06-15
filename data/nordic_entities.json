@@ -1,0 +1,282 @@
+[
+  {
+    "lei": "549300W7L5S281Y3DD68",
+    "legal_name": "ANDFJORD SALMON GROUP AS",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-18"
+  },
+  {
+    "lei": "549300P5VT8OMA17TJ33",
+    "legal_name": "AXACTOR ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-03"
+  },
+  {
+    "lei": "213800J2JPCTXLHQ5R78",
+    "legal_name": "BORR DRILLING LIMITED",
+    "country": "BM",
+    "jurisdiction": "BM",
+    "entity_status": "ACTIVE",
+    "hq_region": ""
+  },
+  {
+    "lei": "549300GKWRT7RXI4VS85",
+    "legal_name": "CANTARGIA AB",
+    "country": "SE",
+    "jurisdiction": "SE",
+    "entity_status": "ACTIVE",
+    "hq_region": "SE-M"
+  },
+  {
+    "lei": "254900D1PHII0FANVY07",
+    "legal_name": "CAVENDISH HYDROGEN ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": ""
+  },
+  {
+    "lei": "5967007LIEEXZXFYNS31",
+    "legal_name": "CIRCIO HOLDING ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-03"
+  },
+  {
+    "lei": "549300D80RYON74MEJ03",
+    "legal_name": "CMB.TECH",
+    "country": "BE",
+    "jurisdiction": "BE",
+    "entity_status": "ACTIVE",
+    "hq_region": "BE-VAN"
+  },
+  {
+    "lei": "549300GU5OHTR1T5IY68",
+    "legal_name": "Castellum Aktiebolag",
+    "country": "SE",
+    "jurisdiction": "SE",
+    "entity_status": "ACTIVE",
+    "hq_region": "SE-O"
+  },
+  {
+    "lei": "529900IUBZBZ0HXFJ114",
+    "legal_name": "CellaVision AB",
+    "country": "SE",
+    "jurisdiction": "SE",
+    "entity_status": "ACTIVE",
+    "hq_region": "SE-M"
+  },
+  {
+    "lei": "636700F2ZNFEE1S05195",
+    "legal_name": "DELLIA GROUP ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-03"
+  },
+  {
+    "lei": "213800GIV9N2A714T434",
+    "legal_name": "DOF GROUP ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-46"
+  },
+  {
+    "lei": "21380012EQMN8XOXBQ51",
+    "legal_name": "ELLIPTIC LABORATORIES ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": ""
+  },
+  {
+    "lei": "529900BIDQN2AOKV6N08",
+    "legal_name": "ELOPAK ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-30"
+  },
+  {
+    "lei": "6367005P4D1VRKCB0O07",
+    "legal_name": "EQURO ISSUER SERVICES AS",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-30"
+  },
+  {
+    "lei": "549300RKWROUEEV6VP74",
+    "legal_name": "GARO Aktiebolag",
+    "country": "SE",
+    "jurisdiction": "SE",
+    "entity_status": "ACTIVE",
+    "hq_region": "SE-F"
+  },
+  {
+    "lei": "5967007LIEEXZXFGWW36",
+    "legal_name": "GOODTECH ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": ""
+  },
+  {
+    "lei": "213800ZFB2MQM3JA6K52",
+    "legal_name": "KLAVENESS COMBINATION CARRIERS ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-03"
+  },
+  {
+    "lei": "254900D88MYGZ7JD5P39",
+    "legal_name": "Lifecare ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": ""
+  },
+  {
+    "lei": "213800MXS7CXYJ2Q1805",
+    "legal_name": "MPC CONTAINER SHIPS ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-03"
+  },
+  {
+    "lei": "549300YA98I8QIPGWZ72",
+    "legal_name": "NORAM DRILLING COMPANY AS",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-03"
+  },
+  {
+    "lei": "254900IQ54IIYYIHF752",
+    "legal_name": "NORDIC AQUA PARTNERS AS",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-03"
+  },
+  {
+    "lei": "254900S4HDF3MYTDLB73",
+    "legal_name": "NORTHERN OCEAN LTD.",
+    "country": "BM",
+    "jurisdiction": "BM",
+    "entity_status": "ACTIVE",
+    "hq_region": ""
+  },
+  {
+    "lei": "5967007LIEEXZXI5D463",
+    "legal_name": "NRC GROUP ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-30"
+  },
+  {
+    "lei": "549300WNKQRREHXMT018",
+    "legal_name": "Nordrest Holding AB",
+    "country": "SE",
+    "jurisdiction": "SE",
+    "entity_status": "ACTIVE",
+    "hq_region": ""
+  },
+  {
+    "lei": "2138001LK2Z2HSER4U15",
+    "legal_name": "PROSAFE SE",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-03"
+  },
+  {
+    "lei": "5967007LIEEXZXAIO813",
+    "legal_name": "PROTECTOR FORSIKRING ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-03"
+  },
+  {
+    "lei": "5493006J8UNWCDMAQW02",
+    "legal_name": "PROXIMAR SEAFOOD AS",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-46"
+  },
+  {
+    "lei": "636700IALCXDTVXING25",
+    "legal_name": "Prisma Properties AB",
+    "country": "SE",
+    "jurisdiction": "SE",
+    "entity_status": "ACTIVE",
+    "hq_region": "SE-AB"
+  },
+  {
+    "lei": "5967007LIEEXZXIARK36",
+    "legal_name": "SCATEC ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-03"
+  },
+  {
+    "lei": "636700TZLHWHJV5B7Z64",
+    "legal_name": "SENTIA ASA",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": "NO-03"
+  },
+  {
+    "lei": "549300RRYIEFEQ72N546",
+    "legal_name": "SynAct Pharma AB",
+    "country": "SE",
+    "jurisdiction": "SE",
+    "entity_status": "ACTIVE",
+    "hq_region": "SE-M"
+  },
+  {
+    "lei": "529900RK1R6HF8KKOI20",
+    "legal_name": "Systemair Aktiebolag",
+    "country": "SE",
+    "jurisdiction": "SE",
+    "entity_status": "ACTIVE",
+    "hq_region": "SE-U"
+  },
+  {
+    "lei": "391200UIIWMXRLGARB95",
+    "legal_name": "Verve Group SE",
+    "country": "SE",
+    "jurisdiction": "SE",
+    "entity_status": "ACTIVE",
+    "hq_region": "SE-AB"
+  },
+  {
+    "lei": "549300FGEL9DD7M1M692",
+    "legal_name": "XPLORA TECHNOLOGIES AS",
+    "country": "NO",
+    "jurisdiction": "NO",
+    "entity_status": "ACTIVE",
+    "hq_region": ""
+  },
+  {
+    "lei": "549300Z20D1BP4MA0040",
+    "legal_name": "Zinzino AB",
+    "country": "SE",
+    "jurisdiction": "SE",
+    "entity_status": "ACTIVE",
+    "hq_region": "SE-O"
+  }
+]

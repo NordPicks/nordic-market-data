@@ -1,0 +1,20 @@
+Data in this repository (the contents of data/) is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt the data for any purpose, including
+commercially, provided you give appropriate credit:
+
+    Data: NordPicks — https://nordpicks.com (CC BY 4.0).
+    Sources: ESMA FIRDS; GLEIF (CC0).
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+Underlying source data carries its own terms:
+- GLEIF LEI data is published under CC0 1.0 (public domain).
+- ESMA FIRDS is official EU reference data published by ESMA.
+NordPicks's classifications and curation in this repository are the
+portion licensed CC BY 4.0 above.
+
+Code in this repository (scripts/, notebooks/) is licensed separately
+under the MIT License — see LICENSE-CODE.

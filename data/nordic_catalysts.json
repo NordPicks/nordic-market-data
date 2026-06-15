@@ -1,0 +1,875 @@
+[
+  {
+    "isin": "SE0008241491",
+    "ticker": "SYNACT",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-06-15",
+    "priority_score": "",
+    "slug": "synact-mfn-2026-06-15"
+  },
+  {
+    "isin": "MHY1096C1093",
+    "ticker": "CAPT",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-15",
+    "priority_score": "",
+    "slug": "capt-mfn-2026-06-15"
+  },
+  {
+    "isin": "NO0010722283",
+    "ticker": "ELABS",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-15",
+    "priority_score": "",
+    "slug": "elabs-mfn-2026-06-15"
+  },
+  {
+    "isin": "NO0013573014",
+    "ticker": "SNTIA",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-15",
+    "priority_score": "",
+    "slug": "sntia-mfn-2026-06-15"
+  },
+  {
+    "isin": "NO0011002586",
+    "ticker": "ELO",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-15",
+    "priority_score": "",
+    "slug": "elo-mfn-2026-06-15"
+  },
+  {
+    "isin": "",
+    "ticker": "HTRO",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-06-14",
+    "priority_score": "",
+    "slug": "htro-mfn-2026-06-14"
+  },
+  {
+    "isin": "",
+    "ticker": "PUUILO",
+    "exchange": "HE",
+    "event_type": "earnings",
+    "event_date": "2026-06-11",
+    "priority_score": "60",
+    "slug": "puuilo-q2-2026"
+  },
+  {
+    "isin": "NO0013355859",
+    "ticker": "LIFE",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-11",
+    "priority_score": "",
+    "slug": "life-mfn-2026-06-11"
+  },
+  {
+    "isin": "SE0016609499",
+    "ticker": "SYSR",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-06-10",
+    "priority_score": "60",
+    "slug": "sysr-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "VESTUM",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-06-10",
+    "priority_score": "",
+    "slug": "vestum-mfn-2026-06-10"
+  },
+  {
+    "isin": "NO0003679102",
+    "ticker": "NRC",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-10",
+    "priority_score": "",
+    "slug": "nrc-mfn-2026-06-10"
+  },
+  {
+    "isin": "NO0010722283",
+    "ticker": "ELABS",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-10",
+    "priority_score": "",
+    "slug": "elabs-mfn-2026-06-10"
+  },
+  {
+    "isin": "SE0022062055",
+    "ticker": "PRISMA",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-06-10",
+    "priority_score": "",
+    "slug": "prisma-mfn-2026-06-10"
+  },
+  {
+    "isin": "",
+    "ticker": "RUSTA",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-06-09",
+    "priority_score": "60",
+    "slug": "rusta-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "RUSTA",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-06-09",
+    "priority_score": "",
+    "slug": "rusta-mfn-2026-06-09"
+  },
+  {
+    "isin": "NO0010715139",
+    "ticker": "SCATC",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-08",
+    "priority_score": "",
+    "slug": "scatc-mfn-2026-06-08"
+  },
+  {
+    "isin": "",
+    "ticker": "ELTEL",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-06-08",
+    "priority_score": "",
+    "slug": "eltel-mfn-2026-06-08"
+  },
+  {
+    "isin": "",
+    "ticker": "HEALTH",
+    "exchange": "HE",
+    "event_type": "disclosure",
+    "event_date": "2026-06-08",
+    "priority_score": "",
+    "slug": "health-mfn-2026-06-08"
+  },
+  {
+    "isin": "NO0013219535",
+    "ticker": "CAVEN",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-07",
+    "priority_score": "",
+    "slug": "caven-mfn-2026-06-07"
+  },
+  {
+    "isin": "",
+    "ticker": "SECT-B",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-06-05",
+    "priority_score": "60",
+    "slug": "sect-b-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "ENEA",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-06-05",
+    "priority_score": "",
+    "slug": "enea-mfn-2026-06-05"
+  },
+  {
+    "isin": "NO0010722283",
+    "ticker": "ELABS",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-05",
+    "priority_score": "",
+    "slug": "elabs-mfn-2026-06-05"
+  },
+  {
+    "isin": "SE0000683484",
+    "ticker": "CEVI",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-06-05",
+    "priority_score": "",
+    "slug": "cevi-mfn-2026-06-05"
+  },
+  {
+    "isin": "",
+    "ticker": "INTEG-B",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-06-04",
+    "priority_score": "60",
+    "slug": "integ-b-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "XSPRAY",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-06-04",
+    "priority_score": "",
+    "slug": "xspray-mfn-2026-06-04"
+  },
+  {
+    "isin": "NO0003679102",
+    "ticker": "NRC",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-04",
+    "priority_score": "",
+    "slug": "nrc-mfn-2026-06-04"
+  },
+  {
+    "isin": "",
+    "ticker": "CLAS-B",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-06-03",
+    "priority_score": "60",
+    "slug": "clas-b-q2-2026"
+  },
+  {
+    "isin": "SE0022062055",
+    "ticker": "PRISMA",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-06-03",
+    "priority_score": "",
+    "slug": "prisma-mfn-2026-06-03"
+  },
+  {
+    "isin": "NO0013355859",
+    "ticker": "LIFE",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-03",
+    "priority_score": "",
+    "slug": "life-mfn-2026-06-03"
+  },
+  {
+    "isin": "",
+    "ticker": "INTRUM",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-06-03",
+    "priority_score": "",
+    "slug": "intrum-mfn-2026-06-03"
+  },
+  {
+    "isin": "SE0000379190",
+    "ticker": "CAST",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-06-02",
+    "priority_score": "",
+    "slug": "cast-mfn-2026-06-02"
+  },
+  {
+    "isin": "SGXZ69436764",
+    "ticker": "BWLPG",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-06-01",
+    "priority_score": "60",
+    "slug": "bwlpg-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "HIAB",
+    "exchange": "HE",
+    "event_type": "disclosure",
+    "event_date": "2026-06-01",
+    "priority_score": "",
+    "slug": "hiab-mfn-2026-06-01"
+  },
+  {
+    "isin": "NO0004913609",
+    "ticker": "GOD",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-01",
+    "priority_score": "",
+    "slug": "god-mfn-2026-06-01"
+  },
+  {
+    "isin": "NO0010209331",
+    "ticker": "PROT",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-06-01",
+    "priority_score": "",
+    "slug": "prot-mfn-2026-06-01"
+  },
+  {
+    "isin": "SGXZ69436764",
+    "ticker": "BWLPG",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-05-30",
+    "priority_score": "",
+    "slug": "bwlpg-mfn-2026-05-30"
+  },
+  {
+    "isin": "",
+    "ticker": "LAMOR",
+    "exchange": "HE",
+    "event_type": "earnings",
+    "event_date": "2026-05-29",
+    "priority_score": "80",
+    "slug": "lamor-q2-2026"
+  },
+  {
+    "isin": "NO0010840515",
+    "ticker": "ACR",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-29",
+    "priority_score": "60",
+    "slug": "acr-q2-2026"
+  },
+  {
+    "isin": "BMG6682J1036",
+    "ticker": "NOL",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-29",
+    "priority_score": "60",
+    "slug": "nol-q2-2026"
+  },
+  {
+    "isin": "BMG730931091",
+    "ticker": "VTURA",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-29",
+    "priority_score": "60",
+    "slug": "vtura-q2-2026"
+  },
+  {
+    "isin": "NO0010893902",
+    "ticker": "PROXI",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-29",
+    "priority_score": "60",
+    "slug": "proxi-q2-2026"
+  },
+  {
+    "isin": "CY0101162119",
+    "ticker": "ENH",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-29",
+    "priority_score": "60",
+    "slug": "enh-q2-2026"
+  },
+  {
+    "isin": "NO0012697095",
+    "ticker": "DELIA",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-29",
+    "priority_score": "60",
+    "slug": "delia-q2-2026"
+  },
+  {
+    "isin": "NO0010861990",
+    "ticker": "PRS",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-29",
+    "priority_score": "60",
+    "slug": "prs-q2-2026"
+  },
+  {
+    "isin": "BMG6904D1083",
+    "ticker": "PLSV",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-28",
+    "priority_score": "60",
+    "slug": "plsv-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "EKTA-B",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-28",
+    "priority_score": "60",
+    "slug": "ekta-b-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "PAAL-B",
+    "exchange": "CO",
+    "event_type": "earnings",
+    "event_date": "2026-05-28",
+    "priority_score": "60",
+    "slug": "paal-b-q2-2026"
+  },
+  {
+    "isin": "NO0010829765",
+    "ticker": "ANDF",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-28",
+    "priority_score": "60",
+    "slug": "andf-q2-2026"
+  },
+  {
+    "isin": "SE0006371126",
+    "ticker": "CANTA",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-05-28",
+    "priority_score": "",
+    "slug": "canta-mfn-2026-05-28"
+  },
+  {
+    "isin": "NO0010722283",
+    "ticker": "ELABS",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-05-28",
+    "priority_score": "",
+    "slug": "elabs-mfn-2026-05-28"
+  },
+  {
+    "isin": "",
+    "ticker": "BULTEN",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-05-28",
+    "priority_score": "",
+    "slug": "bulten-mfn-2026-05-28"
+  },
+  {
+    "isin": "",
+    "ticker": "NORION",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-05-28",
+    "priority_score": "",
+    "slug": "norion-mfn-2026-05-28"
+  },
+  {
+    "isin": "",
+    "ticker": "SOSI1",
+    "exchange": "HE",
+    "event_type": "disclosure",
+    "event_date": "2026-05-28",
+    "priority_score": "",
+    "slug": "sosi1-mfn-2026-05-28"
+  },
+  {
+    "isin": "NO0010360019",
+    "ticker": "NORAM",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-27",
+    "priority_score": "60",
+    "slug": "noram-q2-2026"
+  },
+  {
+    "isin": "NO0013597419",
+    "ticker": "COSH",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-27",
+    "priority_score": "60",
+    "slug": "cosh-q2-2026"
+  },
+  {
+    "isin": "SE0018538068",
+    "ticker": "VER",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-27",
+    "priority_score": "60",
+    "slug": "ver-q2-2026"
+  },
+  {
+    "isin": "NO0010791353",
+    "ticker": "MPCC",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-27",
+    "priority_score": "60",
+    "slug": "mpcc-q2-2026"
+  },
+  {
+    "isin": "SGXZ53070850",
+    "ticker": "HAFNI",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-27",
+    "priority_score": "60",
+    "slug": "hafni-q2-2026"
+  },
+  {
+    "isin": "NO0010791353",
+    "ticker": "MPCC",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-05-27",
+    "priority_score": "",
+    "slug": "mpcc-mfn-2026-05-27"
+  },
+  {
+    "isin": "SE0008241491",
+    "ticker": "SYNACT",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-05-27",
+    "priority_score": "",
+    "slug": "synact-mfn-2026-05-27"
+  },
+  {
+    "isin": "SE0022062055",
+    "ticker": "PRISMA",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-05-27",
+    "priority_score": "",
+    "slug": "prisma-mfn-2026-05-27"
+  },
+  {
+    "isin": "NO0010833262",
+    "ticker": "KCC",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-05-27",
+    "priority_score": "",
+    "slug": "kcc-mfn-2026-05-27"
+  },
+  {
+    "isin": "",
+    "ticker": "MAHA-A",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-26",
+    "priority_score": "80",
+    "slug": "maha-a-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "SANION",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-05-26",
+    "priority_score": "",
+    "slug": "sanion-mfn-2026-05-26"
+  },
+  {
+    "isin": "NO0013033795",
+    "ticker": "CRNA",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-05-26",
+    "priority_score": "",
+    "slug": "crna-mfn-2026-05-26"
+  },
+  {
+    "isin": "NO0012851874",
+    "ticker": "DOFG",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-22",
+    "priority_score": "60",
+    "slug": "dofg-q2-2026"
+  },
+  {
+    "isin": "SE0002480442",
+    "ticker": "ZZ-B",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-22",
+    "priority_score": "60",
+    "slug": "zz-b-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "SLEEP",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-05-22",
+    "priority_score": "",
+    "slug": "sleep-mfn-2026-05-22"
+  },
+  {
+    "isin": "NO0003679102",
+    "ticker": "NRC",
+    "exchange": "OL",
+    "event_type": "disclosure",
+    "event_date": "2026-05-22",
+    "priority_score": "",
+    "slug": "nrc-mfn-2026-05-22"
+  },
+  {
+    "isin": "",
+    "ticker": "PAX",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-21",
+    "priority_score": "60",
+    "slug": "pax-q2-2026"
+  },
+  {
+    "isin": "SE0028000224",
+    "ticker": "FG",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-21",
+    "priority_score": "60",
+    "slug": "fg-q2-2026"
+  },
+  {
+    "isin": "CY0200352116",
+    "ticker": "FRO",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-21",
+    "priority_score": "60",
+    "slug": "fro-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "TCM",
+    "exchange": "CO",
+    "event_type": "earnings",
+    "event_date": "2026-05-21",
+    "priority_score": "60",
+    "slug": "tcm-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "G2M",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-21",
+    "priority_score": "60",
+    "slug": "g2m-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "BTS-B",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-21",
+    "priority_score": "60",
+    "slug": "bts-b-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "ASMDEE-B",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-21",
+    "priority_score": "60",
+    "slug": "asmdee-b-q2-2026"
+  },
+  {
+    "isin": "NO0012928805",
+    "ticker": "NOAP",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-21",
+    "priority_score": "60",
+    "slug": "noap-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "BINV",
+    "exchange": "ST",
+    "event_type": "disclosure",
+    "event_date": "2026-05-21",
+    "priority_score": "",
+    "slug": "binv-mfn-2026-05-21"
+  },
+  {
+    "isin": "",
+    "ticker": "WPTG-B",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-20",
+    "priority_score": "60",
+    "slug": "wptg-b-q2-2026"
+  },
+  {
+    "isin": "NO0010895782",
+    "ticker": "XPLRA",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-20",
+    "priority_score": "60",
+    "slug": "xplra-q2-2026"
+  },
+  {
+    "isin": "BMG1466R1732",
+    "ticker": "BORR",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-20",
+    "priority_score": "60",
+    "slug": "borr-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "BETCO",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-20",
+    "priority_score": "60",
+    "slug": "betco-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "SUS",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-20",
+    "priority_score": "60",
+    "slug": "sus-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "BIOA-B",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-20",
+    "priority_score": "60",
+    "slug": "bioa-b-q2-2026"
+  },
+  {
+    "isin": "SE0006371126",
+    "ticker": "CANTA",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-19",
+    "priority_score": "60",
+    "slug": "canta-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "NIBE-B",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-19",
+    "priority_score": "60",
+    "slug": "nibe-b-q2-2026"
+  },
+  {
+    "isin": "BE0003816338",
+    "ticker": "CMBTO",
+    "exchange": "OL",
+    "event_type": "earnings",
+    "event_date": "2026-05-19",
+    "priority_score": "60",
+    "slug": "cmbto-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "HOME-B",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-18",
+    "priority_score": "60",
+    "slug": "home-b-q2-2026"
+  },
+  {
+    "isin": "SE0022088217",
+    "ticker": "NREST",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-15",
+    "priority_score": "60",
+    "slug": "nrest-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "QSYS",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-15",
+    "priority_score": "60",
+    "slug": "qsys-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "MORROW",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-13",
+    "priority_score": "60",
+    "slug": "morrow-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "FNM",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-13",
+    "priority_score": "60",
+    "slug": "fnm-q2-2026"
+  },
+  {
+    "isin": "SE0015812417",
+    "ticker": "GARO",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-13",
+    "priority_score": "60",
+    "slug": "garo-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "MER",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-12",
+    "priority_score": "60",
+    "slug": "mer-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "AAC",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-12",
+    "priority_score": "60",
+    "slug": "aac-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "MEDIO",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-07",
+    "priority_score": "60",
+    "slug": "medio-q2-2026"
+  },
+  {
+    "isin": "",
+    "ticker": "KOGO",
+    "exchange": "ST",
+    "event_type": "earnings",
+    "event_date": "2026-05-06",
+    "priority_score": "60",
+    "slug": "kogo-q2-2026"
+  }
+]
